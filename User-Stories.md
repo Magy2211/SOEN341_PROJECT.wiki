@@ -6,4 +6,4 @@ User Story 3: As a student/candidate, I want to be able to view all the job post
 
 User Story 4 (Monika): As a student/candidate, I want to be able to view all my job offers easily, so that I can accept or decline the job offer. <br />
 
-User Story 4 (Laurie): As an employer, I want to be able to browse candidates, so that I can select them for an interview. <br />
+User Story 5 (Laurie): As an employer, I want to be able to browse candidates, so that I can select them for an interview. <br />
