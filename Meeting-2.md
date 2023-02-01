@@ -27,5 +27,5 @@
   * Every team member completed the tasks that were assigned to them
   * No issues encountered
 * Remaining tasks for Sprint 1
-  * Having open Issues
+  * Must have open Issues in the repository
     * The team needs the TA to clarify what is expected
