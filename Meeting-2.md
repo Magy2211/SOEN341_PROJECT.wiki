@@ -9,7 +9,7 @@
 **Absents:**
 
 **Location:** Online  
-**Date:** Sunday, January 30, 2023   
+**Date:** Monday, January 31, 2023   
 **Start time:** 8:00 pm   
 **End time:** 8:10 pm   
 
