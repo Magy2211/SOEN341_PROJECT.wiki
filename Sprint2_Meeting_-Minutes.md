@@ -36,38 +36,28 @@
 * Creating and Managing student Profiles: 
   * Story Points: 7  
   * Tasks: 
-    * Establishing a connection with MySQL database (Story Points: 2)
-    * Establish the Login/ registration code on the Backend (Story Points: 3)
-    * Establish the user interface for login/ registration for Frontend (Story Points: 2) 
+    * Establishing a connection with MySQL database (Story Points: 2)(Magy and Ibrahim) 
+    * Establish the Login/ registration code on the Backend (Story Points: 3) (Kirollos and Laurie) 
+    * Establish the user interface for login/ registration for Frontend (Story Points: 2) (Rana and Monica) 
 * Browsing for available postings:
   * Story Points: 
   * Tasks: 
     *
-* Programming language for the project
-  * The team decided to use C#.
-* Role distribution
-  * The roles were distributed as follows:
-    * Magy Gerges: Team Leader
-    * Rana Gohar: Front-End Developer
-    * Monika Moanes: Front-End Developer
-    * Kirollos Georgy: Back-End Developer
-    * Ibrahim Abdelhadi: Reviewer
-    * Laurie Anne Laberge: Back-End Developer
-* Tasks to be completed before the next meeting
-  * The name, GitHub username, and the strengths of each team member must be included in the README file. At least 4 user stories must me created to document core features of the project.
 
-**Tasks:**    
-   
-**All team members:** 
-Add name, GitHub username, and strengths to the README file.
-Come up with a user story to explain a feature of the project.     
-**DEADLINE:** Tuesday, January 31, 2023
+**Tasks:** 
+ * Splitting the second core feature to tasks and assign story points.(Magy) 
+ * Identify 2 acceptance test suites for each user story (See appendix A in the sprint 2 guidelines) (Rana) 
+ * Identify risks related to user stories and indicating the probablity and impact (provide two countermeasures)(Monica) 
+ * Summary of plan for sprint 3(Laurie) 
+ * Research done for how the three tasks for Issue #3 will be done. (Everyone) 
+       
+**DEADLINE:** Tuesday, February 14, 2023
 
 **Next meeting:**   
    
-**Date:** Tuesday, January 31, 2023   
+**Date:** Tuesday, February 14, 2023   
 **Location:** Online   
-**Start time:** TBD   
+**Start time:** 8:30 PM 
 
 **Objectives:**
 * Get each team member to report on the progress of their tasks
