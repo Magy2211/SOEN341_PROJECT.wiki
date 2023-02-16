@@ -12,16 +12,10 @@
 **Location:** Online  
 **Date:** Sunday, January 29, 2023   
 **Start time:** 8:30 pm   
-**End time:**  pm   
+**End time:** 9:20 pm   
 
 **Objectives:**
-* Decide on a core features 
-
-
-**Topics to be discussed:**
-* Discuss which programming language is better suited for the project
-* Discuss the strengths of each team member and distribute the roles accordingly
-* Discuss the tasks to be completed before the next meeting
+* Decide on core features 
 
 **Topics discussed:**
 * Three additional features: 
@@ -62,4 +56,4 @@
 **Objectives:**
 * Get each team member to report on the progress of their tasks
 * Resolve any issues encountered
-* Assign tasks to complete Sprint 1
+* Assign tasks to complete Sprint 2
