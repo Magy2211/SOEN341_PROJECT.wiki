@@ -5,7 +5,7 @@
     * Establish the Login/ registration code on the Backend (Story Points: 3) 
     * Establish the user interface for login/ registration for Frontend (Story Points: 2) 
 
-Reasoning for attributed story points: 
+Reasoning for attributed story points: The story points attribution was based on the amount of work to be done for frontend and backend coding and how much testing and setup is required. 
 
 * Browsing for available postings:
   * Story Points: 12 
@@ -15,4 +15,4 @@ Reasoning for attributed story points:
     * Code on the Backend for uploading the job postings. (Story Points: 3)
     * Code on the Backend the browsing/filtering for job postings. (Story Points: 4)
 
-Reasoning for attributed story points: 
+Reasoning for attributed story points: The story points attribution was based on the amount of work to be done for frontend and backend coding and how much testing and setup is required. 
