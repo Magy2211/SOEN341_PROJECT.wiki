@@ -16,7 +16,7 @@ Countermeasure 2: Implementing a search algorithm that takes into account a user
 
 **User Story 3:** The student/ candidate wants to be able to register on the website and create their profile by adding their Curriculum Vitae
 
-Risks: when a candidate cannot log in to the website or update his resume.
+Possible Risk: when a candidate cannot log in to the website or update his resume.
 
 Countermeasure 1: Developers must ensure that it is simple to submit an application for a job, upload a resume, and ensure that the website is set up and prepared for file uploads.
 
@@ -28,7 +28,7 @@ Countermeasure 2: In order to help people upload files, ensure functionality, an
 
 Possible risk: If the candidate doesn't provide all of his information or a LinkedIn for him, the interviewer may have trouble locating him, which could result in dissatisfaction and possibly lost opportunities.
 
-Countermeasure 1 : Before applying for a job, a candidate should ensure that his resume has all of his relevant information in order to facilitate an easy selection by the interviewer. 
+Countermeasure 1: Before applying for a job, a candidate should ensure that his resume has all of his relevant information in order to facilitate an easy selection by the interviewer. 
 
-countermeasure 2: : After reducing the number of applicants, employers must be certain of the individuals they choose, schedule interviews fast, and ensure the website is stable to prevent crashes.
+Countermeasure 2: After reducing the number of applicants, employers must be certain of the individuals they choose, schedule interviews fast, and ensure the website is stable to prevent crashes.
 
