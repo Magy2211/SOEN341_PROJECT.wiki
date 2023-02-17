@@ -1,4 +1,4 @@
-User story 1: As a student/candidate, I want to be able to search for jobs on the website that match my requirements easily.
+**User story 1:** As a student/candidate, I want to be able to search for jobs on the website that match my requirements easily.
 
 Possible Risk: Inaccurate search results that do not match the candidate's requirements, leading to frustration and potentially missed opportunities.
 
@@ -6,7 +6,7 @@ Countermeasure 1: Implementing a robust search algorithm that takes into account
 
 Countermeasure 2: Providing clear and concise instructions on how to use the search function, including information on how to refine and customize search criteria, to help users get the most out of the search functionality and avoid confusion or frustration. 
 
-User story 2: As a user, I want to be able to search for jobs by location on the website, so that I can find opportunities in my desired area.
+**User story 2:** As a user, I want to be able to search for jobs by location on the website, so that I can find opportunities in my desired area.
 
 Possible Risk: Incorrect or incomplete location data, leading to inaccurate job search results and user frustration.
 
@@ -14,7 +14,7 @@ Countermeasure 1: Ensuring that location data is accurate and up-to-date by regu
 
 Countermeasure 2: Implementing a search algorithm that takes into account a user's specified location criteria and provides relevant and accurate job search results. Additionally, offering users the ability to refine their search criteria can help them find job opportunities in specific neighborhoods or regions, and improve their overall user experience on the site.
 
-User Story 3: The student/ candidate wants to be able to register on the website and create their profile by adding their Curriculum Vitae
+**User Story 3:** The student/ candidate wants to be able to register on the website and create their profile by adding their Curriculum Vitae
 
 Risks: when a candidate cannot log in to the website or update his resume.
 
@@ -23,7 +23,7 @@ Countermeasure 1: Developers must ensure that it is simple to submit an applicat
 Countermeasure 2: In order to help people upload files, ensure functionality, and avoid confusion or discontent, it is essential to provide clear and straightforward directions on how to do so, including information on how to register.
 
 
-User Story 4: As an employer, I want to be able to browse candidates, so that I can select them for an interview
+**User Story 4:** As an employer, I want to be able to browse candidates, so that I can select them for an interview
 
 
 Possible risk: If the candidate doesn't provide all of his information or a LinkedIn for him, the interviewer may have trouble locating him, which could result in dissatisfaction and possibly lost opportunities.
