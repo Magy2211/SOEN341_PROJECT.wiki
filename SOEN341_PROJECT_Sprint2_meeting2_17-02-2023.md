@@ -9,7 +9,7 @@
 
 **Absents:**
 
-**Location:** JMSB common room 3rd floor
+**Location:** JMSB common room 3rd floor     
 **Date:** Friday, February 17, 2023   
 **Start time:** 11:30 am   
 **End time:** 12:20 am  
