@@ -31,7 +31,7 @@
 * Running the project on personal computer
   * Currently not working for Rana, Monika and Ibrahim
     * Team members will continue to try solving the errors individually
-    * Ask Laurie if help needed to set up the project (in Eclipse), the server or the database
+    * Ask Laurie if needed to help set up the project (in Eclipse), the server or the database
 * Task distribution
   * Finishing the sprint 2 features in priority
   * Moving on to sprint 3 features afterwards
