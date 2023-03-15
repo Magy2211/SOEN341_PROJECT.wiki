@@ -5,7 +5,7 @@ As a student/candidate, I to be able to manage my profile to provide accurate in
 As a student/candidate, I want to be able to browse available job postings so that I can apply to jobs. <br />
 
 ## User Story 7:   
-As an employer, I want to be able to add and manage job postings, so the students can apply to jobs. <br />
+As an employer, I want to be able to add and manage job postings, so the students can apply to available positions. <br />
 
 ## User Story 8:  
 As a student/candidate, I want to be able to apply to jobs postings so that I can get selected for an interview. <br />
