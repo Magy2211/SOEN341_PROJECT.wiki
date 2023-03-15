@@ -23,3 +23,11 @@ As a student/candidate, I want to be able to browse available job postings so th
 * In the student home page, allow the student to select "Browse job postings"
 * Create a page where the list of all job postings added by employers are displayed
 * Allow the student to click on a job posting to view its contents
+
+## User Story #8:   
+As a student/candidate, I want to be able to apply to jobs postings so that I can get selected for an interview
+### Tasks breakdown (Sample):
+* When viewing a job posting, allow the student to select "Apply" to apply to the job posting
+* After applying to a job posting, link the student information to the job posting in the database
+* Inform the student of whether the job application was successful or not
+* Allow the employers to access to the profile information of the students who successfully applied to a job posting
