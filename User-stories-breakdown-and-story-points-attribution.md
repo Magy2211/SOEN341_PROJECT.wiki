@@ -28,6 +28,6 @@ As a student/candidate, I want to be able to browse available job postings so th
 As a student/candidate, I want to be able to apply to jobs postings so that I can get selected for an interview
 ### Tasks breakdown (Sample):
 * When viewing a job posting, allow the student to select "Apply" to apply to the job posting
-* After applying to a job posting, link the student information to the job posting in the database
+* After successfully applying to a job posting, link the student to the job posting in the database
 * Inform the student of whether the job application was successful or not
 * Allow the employers to access to the profile information of the students who successfully applied to a job posting
