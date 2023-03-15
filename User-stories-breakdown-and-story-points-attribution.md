@@ -16,3 +16,10 @@ Reasoning for attributed story points: The story points attribution was based on
     * Code on the Backend the browsing/filtering for job postings. (Story Points: 4)
 
 Reasoning for attributed story points: The story points attribution was based on the amount of work to be done for frontend and backend coding and how much testing and setup is required. 
+
+## User Story #6:   
+As a student/candidate, I want to be able to browse available job postings so that I can apply to jobs
+### Tasks breakdown (Sample):
+* In the student home page, allow the student to select "Browse job postings"
+* Create a page where the list of all job postings added by employers are displayed
+* Allow the student to click on a job posting to view its contents
