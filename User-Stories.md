@@ -1,7 +1,7 @@
 # Sprint 2
 
 ### User Story 1 (CORE FEATURE):   
-As a student/candidate, I to be able to manage my profile to provide accurate information to the employer.<br />
+As a student/candidate, I want to be able to manage my profile to provide accurate information to the employer.<br />
   
 # Sprint 3
 
