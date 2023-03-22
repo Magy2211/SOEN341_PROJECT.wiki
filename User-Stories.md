@@ -2,7 +2,7 @@
 
 ### User Story 1 (CORE FEATURE):   
 As a student/candidate, I to be able to manage my profile to provide accurate information to the employer.<br />
-
+  
 # User Stories for Sprint 3
 
 ### User Story 3:   
