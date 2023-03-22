@@ -1,21 +1,21 @@
-###Sprint 2
+# Sprint 2
 
 ### User Story 1 (CORE FEATURE):   
 As a student/candidate, I to be able to manage my profile to provide accurate information to the employer.<br />
   
-###Sprint 3
-
-### User Story 3:   
-As a student/candidate, I want to be able to view all the job postings I have applied to, so that I can track my applications.<br />
-
-### User Story 4:   
-As a student/candidate, I want to be able to view my interview invitations, so that I can accept or decline the invitation. <br />
+# Sprint 3
 
 ### User Story 6 (CORE FEATURE):  
 As a student/candidate, I want to be able to browse available job postings so that I can apply to jobs. <br />
 
 ### User Story 8 (CORE FEATURE):  
 As a student/candidate, I want to be able to apply to jobs postings so that I can get selected for an interview. <br />
+
+### User Story 3:   
+As a student/candidate, I want to be able to view all the job postings I have applied to, so that I can track my applications.<br />
+
+### User Story 4:   
+As a student/candidate, I want to be able to view my interview invitations, so that I can accept or decline the invitation. <br />
 
 ### User Story 7 (CORE FEATURE):   
 As an employer, I want to be able to add and manage job postings, so the students can apply to available positions. <br />
@@ -29,7 +29,7 @@ As an employer, I want to be able to view the candidates who applied to each of 
 ### User Story 10:   
 As an employer, I want to be able to view the information of the students who applied to each of my job postings, so that I can determine if they meet the job requirements. <br />
 
-###Sprint 4
+# Sprint 4
 
 ### User Story 2:
 As a student/candidate, I want to be able to filter the jobs postings by engineering field, so that I can see job postings that interest me. <br />
