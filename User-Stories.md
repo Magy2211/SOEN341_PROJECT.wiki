@@ -12,7 +12,7 @@ As a student/candidate, I want to be able to browse available job postings so th
 As a student/candidate, I want to be able to apply to jobs postings so that I can get selected for an interview. <br />
 
 ### User Story 3:   
-As a student/candidate, I want to be able to view all the job postings I have applied to, so that I can track my applications.<br />
+As a student/candidate, I want to be able to view all the job postings I have applied to, so that I can track my applications. <br />
 
 ### User Story 4:   
 As a student/candidate, I want to be able to view my interview invitations, so that I can accept or decline the invitation. <br />
@@ -27,7 +27,10 @@ As an employer, I want to be able to view the job postings I added to the websit
 As an employer, I want to be able to view the candidates who applied to each of my job postings, so that I can select them for an interview. <br />
 
 ### User Story 10:   
-As an employer, I want to be able to view the information of the students who applied to each of my job postings, so that I can determine if they meet the job requirements. <br />
+As an employer, I want to be able to view the complete information of a student who applied to my job posting, so that I can determine if they meet the job requirements. <br />
+
+### User story #14:
+As an employer, I want to be able to select a student for an interview, so that I can offer them a job. <br />
 
 # Sprint 4
 
