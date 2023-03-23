@@ -4,13 +4,14 @@
 As a student/candidate, I want to be able to manage my profile to provide accurate information to the employer.<br /> 
 
 ### Tasks breakdown: 
-    * (3) Implement a registration and login system.
-    * (2) Allow students to view their personal information.
-    * (3) Allow student to make changes to their personal information.
+    * Implement a registration and login system. (3 story points)
+    * Create a databse table containing students personal information. (1 story point)
+    * Create user interface for entering personal information and viewing the information. (3 story points)
+    * Implement a feature to modify a student information in the database. (2 story points)
 
 ### Total story points: 9
-### Reasoning for attributed story points: 
-The tasks are straighforward to implement as there are available tutorials online. The system is small and simple but most of the team is inexperienced.
+### Reasoning for attributed story points:  
+The story points attribution was based on the amount of work to be done for frontend and backend coding and how much testing and setup is required. 
 
 # Sprint 3
 
@@ -18,38 +19,85 @@ The tasks are straighforward to implement as there are available tutorials onlin
 As a student/candidate, I want to be able to browse available job postings so that I can apply to jobs. <br />
 
 ### Tasks breakdown: 
-    * (3) Implement a registration and login system.
-    * (2) Allow students to view their personal information.
-    * (3) Allow student to make changes to their personal information.
+    * Create a user interface to view all job postings in the system. (2 story points)
+    * Create a user interface to view the information about a specific job posting upon request. (2 story points)
 
-    * Establish the UI for frontend to present the job postings and all related data. (Story Points: 2)
-    * Upload and save the job postings on the database and test that it works appropriately. (Story Points: 3)
-    * Code on the Backend for uploading the job postings. (Story Points: 3)
-    * Code on the Backend the browsing/filtering for job postings. (Story Points: 4)
+### Total story points: 4
+### Reasoning for attributed story points: 
+The story points attribution was based on the amount of work to be done for frontend and backend coding and how much testing and setup is required.  
 
-### Total story points: 
+## User story #8 (CORE FEATURE):
+As a student/candidate, I want to be able to apply to jobs postings so that I can get selected for an interview. <br />
 
-### Reasoning for attributed story points: The story points attribution was based on the amount of work to be done for frontend and backend coding and how much testing and setup is required. 
+### Tasks breakdown: 
+    * Create a database table containing job applications information. (1 story point)
+    * Create a user interface for applying to job postings. (2 story points)
 
-## User Story #6:   
-As a student/candidate, I want to be able to browse available job postings so that I can apply to jobs
-### Tasks breakdown:
-* In the student home page, allow the student to select "Browse job postings"
-* Create a page where the list of all job postings added by employers are displayed
-* Allow the student to click on a job posting to view its contents
+### Total story points: 3
+### Reasoning for attributed story points: 
+The story points attribution was based on the amount of work to be done for frontend and backend coding and how much testing and setup is required. 
 
-## User Story #8:   
-As a student/candidate, I want to be able to apply to jobs postings so that I can get selected for an interview
-### Tasks breakdown (Sample):
-* When viewing a job posting, allow the student to select "Apply" to apply to the job posting
-* After successfully applying to a job posting, link the student to the job posting in the database
-* Inform the student of whether the job application was successful or not
-* Allow the employers to access to the profile information of the students who successfully applied to a job posting
+## User story #3:
+As a student/candidate, I want to be able to view all the job postings I have applied to, so that I can track my applications. <br />
 
-## User Story #8:   
-As a student/candidate, I want to be able to apply to jobs postings so that I can get selected for an interview
-### Tasks breakdown:
-* When viewing a job posting, allow the student to select "Apply" to apply to the job posting
-* After successfully applying to a job posting, link the student to the job posting in the database
-* Inform the student of whether the job application was successful or not
-* Allow the employers to access to the profile information of the students who successfully applied to a job posting
+### Tasks breakdown: 
+    * Create a user interface to view all the job postings a student applied to as well as its status. (2 story points)
+    * Create a user interface to view the information about a specific job posting the student applied to upon request. (2 story points)
+
+### Total story points: 4
+### Reasoning for attributed story points: 
+The story points attribution was based on the amount of work to be done for frontend and backend coding and how much testing and setup is required.  
+
+## User story #7 (CORE FEATURE):
+As an employer, I want to be able to add and manage job postings, so the students can apply to available positions. <br />
+
+### Tasks breakdown: 
+    * Create a database table containing job postings information. (1 story point)
+    * Create a user interface for entering information about the job postings. (3 story points)
+    * Implement a feature to modify a job posting information in the database. (2 story points) 
+
+### Total story points: 6
+### Reasoning for attributed story points: 
+The story points attribution was based on the amount of work to be done for frontend and backend coding and how much testing and setup is required. 
+
+ ## User story #9:
+As an employer, I want to be able to view the job postings I added to the website, so that I can track them. <br />
+
+### Tasks breakdown: 
+    * Create a user interface for viewing the job postings an employer added to the system. (2 story points)
+    * Create a user interface for viewing a specific job posting an employer added to the system upon request. (2 story points) 
+
+### Total story points: 4
+### Reasoning for attributed story points: 
+The story points attribution was based on the amount of work to be done for frontend and backend coding and how much testing and setup is required. 
+
+  ## User story #5:
+As an employer, I want to be able to view the candidates who applied to each of my job postings, so that I can select them for an interview. <br />
+
+### Tasks breakdown: 
+    * Create a user interface for viewing a list of the the students who applied to a job posting. (2 story points)
+
+### Total story points: 2
+### Reasoning for attributed story points: 
+The story points attribution was based on the amount of work to be done for frontend and backend coding and how much testing and setup is required. 
+
+ ## User story #10:
+As an employer, I want to be able to view the complete information of a student who applied to my job posting, so that I can determine if they meet the job requirements. <br />
+
+### Tasks breakdown: 
+    * Create a user interface for viewing the complete information of a student that applied to a job posting. (2 story point)
+
+### Total story points: 2
+### Reasoning for attributed story points: 
+The story points attribution was based on the amount of work to be done for frontend and backend coding and how much testing and setup is required.
+
+ ## User story #14:
+As an employer, I want to be able to select a student for an interview, so that I can offer them a job. <br />
+
+### Tasks breakdown: 
+    * Create a user interface for selecting the student for an interview. (1 story point)
+    * Update the status of the student's application in the database. (3 story points)
+
+### Total story points: 4
+### Reasoning for attributed story points: 
+The story points attribution was based on the amount of work to be done for frontend and backend coding and how much testing and setup is required.  
