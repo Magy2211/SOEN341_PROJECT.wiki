@@ -48,6 +48,16 @@ As a student/candidate, I want to be able to view all the job postings I have ap
 ### Reasoning for attributed story points: 
 The story points attribution was based on the amount of work to be done for frontend and backend coding and how much testing and setup is required.  
 
+## User story #4:
+As a student/candidate, I want to be able to view my interview invitations, so that I can accept or decline the invitation. <br />
+
+### Tasks breakdown: 
+    * Create a user interface to view the job postings for which the student has been invited to an interview. (3 story points)
+
+### Total story points: 3
+### Reasoning for attributed story points: 
+The story points attribution was based on the amount of work to be done for frontend and backend coding and how much testing and setup is required.  
+
 ## User story #7 (CORE FEATURE):
 As an employer, I want to be able to add and manage job postings, so the students can apply to available positions. <br />
 
