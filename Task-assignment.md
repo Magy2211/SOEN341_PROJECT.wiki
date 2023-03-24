@@ -1,7 +1,7 @@
 * Welcome page: Add the name of the website below the Welcome: (Rana) 
 * Opening the job posting on the right (Magy) 
 * Remove employers for the blue bar(Kiro) 
-* Application page frontend (Magy) -DONE 
+* Application page frontend (Magy) DONE 
 * Profile page and add the blue bar at the top frontend design (Monika) 
 * List of jobs posted for employer frontend (Rana) 
 * List of applicants on the employer side Frontend (Laurie) 
