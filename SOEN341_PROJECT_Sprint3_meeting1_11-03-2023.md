@@ -22,7 +22,9 @@
 **Topics discussed:**
 * Feedback from Friday's demo
   * Must work on front-end
-    * Get design ideas from existing websites with similar functionality
+    * Get design ideas from existing websites with similar functionality (ex. Indeed)
+      * Include a blue bar at the top of every page
+      * In the bar, provide hyperlinks to navigate between pages (ex. profile view, job posting view)
   * Must clean up and organize the GitHub
     * User stories (in issues) do not correspond to required core features and/or proposed features
     * User stories (in issues) should belong to a milestone
