@@ -2,7 +2,9 @@
 
 
 **This acceptance test is for #1.**
+
 **User story: As a student/candidate, I want to be able to manage my profile to provide accurate information to the employer.**
+
 **Acceptance test:**
 1.	Navigate to the website's homepage.
 2.	Log in to your candidate account.
