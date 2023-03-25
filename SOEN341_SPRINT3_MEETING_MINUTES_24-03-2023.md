@@ -25,7 +25,7 @@
   * Add more details to the first meeting minutes of sprint 3. (Laurie) 
   * Fill the About page and have a feedback form in it (so that it counts as an additional feature) (Sprint 4) 
   * Make the search bar functional (Sprint 4) (Kiro) 
-  * Editing profile for student and for employer to show the changes(Monika and Magy) 
+  * Editing profile for student and for employer to show the changes(Monika and Magy done) 
   * Page to view applicant information and select them for an interview ( bring all the information on the white box in the middle of the page)
     * Remove the search bar and put everything in terms of information in a white translucent box in the middle of the page (Monika)  
   * Add a button in the blue bar and in the home page to access the "Add job posting page" (Kiro and Rana) 
