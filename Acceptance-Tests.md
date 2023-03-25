@@ -1,5 +1,3 @@
-**Issue Tracking**
-
 
 **This acceptance test is for #1.**
 
@@ -17,9 +15,11 @@
 9.	Log back in and verify that your profile changes are still visible.
 
 
-**Issue Tracking**
+
 **This acceptance test is for #2.**
+
 **User story: As a student/candidate, I want to be able to filter the job postings by engineering field, so that I can see job postings that interest me.**
+
 **Acceptance test:**
 1.	Navigate to the website's homepage.
 2.	Log in to your candidate account.
@@ -33,9 +33,11 @@
 10.	Log back in and verify that the job you applied for is listed in your job applications.
 
 
-**Issue Tracking**
+
 **This acceptance test is for #3.**
+
 **User story: As a student/candidate, I want to be able to view all the job postings I have applied to, so that I can track my applications.**
+
 **Acceptance test:**
 1.	Navigate to the website's homepage.
 2.	Log in to your candidate account.
@@ -46,8 +48,9 @@
 7.	Log back in and verify that your job applications are still visible.
 
 
-**Issue Tracking**
+
 **This acceptance test is for #4.**
+
 **Acceptance test:**
 
 1.	User logs into the website with the username and password that have been created.
@@ -56,9 +59,11 @@
 4.	If the user gets an interview, he will be able to click on the "accept" or "decline" button.
 
 
-**Issue Tracking**
+
 **This acceptance test is for #5.**
+
 **User story: As an employer, I want to be able to view the candidates who applied to each of my job postings, so that I can select them for an interview**
+
 **Acceptance test:**
 1.	Navigate to the website's homepage.
 2.	Log in to your employer account.
@@ -71,9 +76,10 @@
 
 
 
-**Issue Tracking**
 **This acceptance test is for #6.**
+
 **User story: As a student/candidate, I want to be able to browse available job postings so that I can apply to jobs.**
+
 **Acceptance test:**
 1.	Navigate to the website's homepage.
 2.	Log in to your candidate account.
@@ -91,9 +97,10 @@ If all of the above steps are successfully completed, then your website satisfie
 
 
 
-**Issue Tracking**
 **This acceptance test is for #7.**
+
 **User story: As an employer, I want to be able to add and manage job postings, so the students can apply to available positions.**
+
 **Acceptance test:**
 1.	Navigate to the website's homepage.
 2.	Log in to your employer account.
@@ -110,9 +117,10 @@ If all of the above steps are successfully completed, then your website satisfie
 
 
 
-**Issue Tracking**
 **This acceptance test is for #8.**
+
 **User story: As a student/candidate, I want to be able to apply to job postings so that I can get selected for an interview.**
+
 **Acceptance test:**
 1.	Navigate to the website's homepage.
 2.	Log in to your candidate account.
@@ -127,9 +135,11 @@ If all of the above steps are successfully completed, then your website satisfie
 11.	If selected for an interview, prepare for the interview and attend it.
 
 
-**Issue Tracking**
+
 **This acceptance test is for #9.**
+
 **User story: As an employer, I want to be able to view the job postings I added to the website, so that I can track them.**
+
 **Acceptance test:**
 1.	Navigate to the website's homepage.
 2.	Log in to your employer account.
@@ -139,9 +149,11 @@ If all of the above steps are successfully completed, then your website satisfie
 6.	Verify that you can delete a job posting that is no longer valid or relevant.
 
 
-**Issue Tracking**
+
 **This acceptance test is for #10.**
+
 **User story: As an employer, I want to be able to view the complete information of a student who applied to my job posting, so that I can determine if they meet the job requirements.**
+
 **Acceptance test:**
 1.	Navigate to the website's homepage.
 2.	Log in to your employer account.
@@ -155,9 +167,10 @@ If all of the above steps are successfully completed, then your website satisfie
 
 
 
-**Issue Tracking**
 **This acceptance test is for #12.**
+
 **User story: As a student/candidate, I want to be able to sort the job postings by expiration date, so that I can prioritize my applications.**
+
 **Acceptance test:**
 1.	Navigate to the website's homepage.
 2.	Log in to your candidate account.
@@ -170,9 +183,11 @@ If all of the above steps are successfully completed, then your website satisfie
 9.	Verify that you can keep track of your applications and prioritize your follow-ups.
 
 
-**Issue Tracking**
+
 **This acceptance test is for #13.**
+
 **User story: As a student/candidate, I want to be notified when I get an interview invitation, so that I can view my interview invitation.**
+
 **Acceptance test:**
 1.	Navigate to the website's homepage.
 2.	Log in to your candidate account.
@@ -187,10 +202,10 @@ If all of the above steps are successfully completed, then your website satisfie
 
 
 
-
-**Issue Tracking**
 **This acceptance test is for #14.**
+
 **User story: As an employer, I want to be able to select a student for an interview, so that I can offer them a job.**
+
 **Acceptance test:**
 1.	Navigate to the website's homepage.
 2.	Log in to your employer account.
