@@ -1,4 +1,4 @@
-** Demo Video **
+**Demo Video:**
 
 * Start by creating an employer profile. 
 * Log in to that employer profile. 
