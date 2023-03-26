@@ -35,6 +35,7 @@
 **Probability:** Moderate, as issues with login or resume updates can occur due to various reasons such as technical glitches, user errors, and system maintenance.
 
 **Impact: **High, as the inability to log in or update resumes can lead to frustration and potentially cause a user to miss out on job opportunities, which can harm the website's reputation and user experience.
+
 ------------------------------------------------------------------------------------------------------------------------------------------
 **User Story 4:** As an employer, I want to be able to browse candidates, so that I can select them for an interview
 
@@ -60,6 +61,7 @@
 **Probability:** Medium. There is always a possibility of unforeseen technical issues that could cause the database to crash.
 
 **Impact:** High. If the website's database crashes, employers will not be able to view the candidates who have applied to their job postings, potentially resulting in missed opportunities.
+
 ------------------------------------------------------------------------------------------------------------------------------------------
 **User story 6:** As a student/candidate, I want to be able to browse available job postings so that I can apply to jobs.
 
@@ -98,6 +100,7 @@
 **Probability:** Medium. As technical issues can arise from a variety of factors such as server maintenance, updates, or glitches in the system.
 
 **Impact:** High, as technical issues preventing candidates from submitting their applications can result in lost opportunities for both the candidate and the employer, leading to negative impacts on the user experience and potential business outcomes.
+
 ------------------------------------------------------------------------------------------------------------------------------------------
 
 **User story 9:** As an employer, I want to be able to view the job postings I added to the website, so that I can track them.
@@ -111,6 +114,7 @@
 **Probability: **Medium to High, as inaccurate or incomplete job postings can occur due to human error or lack of attention to detail.
 
 **Impact:** Moderate to High, as inaccurate or incomplete job postings can lead to confusion and missed opportunities for potential candidates.
+
 ------------------------------------------------------------------------------------------------------------------------------------------
 **User story 10:** As an employer, I want to be able to view the complete information of a student who applied to my job posting, so that I can determine if they meet the job requirements.
 
@@ -123,6 +127,7 @@
 **Probability:** Moderate, as there is a possibility that candidates may not provide complete or accurate information.
 
 **Impact: **High, as incomplete or inaccurate information could result in wasted time and missed opportunities for the employer.
+
 ------------------------------------------------------------------------------------------------------------------------------------------
 **User story 12:** As a student/candidate, I want to be able to sort the job postings by expiration date, so that I can prioritize my applications.
 
@@ -135,6 +140,7 @@
 **Probability:** Medium, as inaccuracies in job posting data can happen, but can be mitigated with regular updates and maintenance.
 
 **Impact: **Moderate, as candidates may waste time applying to expired job postings or miss out on job opportunities if they are not able to sort by expiration date.
+
 ------------------------------------------------------------------------------------------------------------------------------------------
 **User story 13:** As a student/candidate, I want to be notified when I get an interview invitation, so that I can view my interview invitation.
 
@@ -147,6 +153,7 @@ Countermeasure 2: Providing alternative notification methods, such as email or t
 Probability: Medium to high, as notification systems can be prone to failure or malfunction, and technical issues can arise unexpectedly.
 
 Impact: High, as missed interview invitations can result in missed opportunities for candidates, and potentially impact their job search process and career prospects.
+
 ------------------------------------------------------------------------------------------------------------------------------------------
 **User story 14:** As an employer, I want to be able to select a student for an interview, so that I can offer them a job.
 
