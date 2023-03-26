@@ -22,6 +22,7 @@
 **Probability:** Moderate, as the accuracy of location data can be impacted by various factors such as user input errors, incomplete or outdated information, and system issues.
 
 **Impact:** Moderate, as inaccurate job search results can lead to frustration and potentially cause a user to miss out on job opportunities in their desired location, which can negatively impact their job search experience and potentially harm the website's reputation.
+
 ------------------------------------------------------------------------------------------------------------------------------------------
 **User Story 3:** The student/ candidate wants to be able to register on the website and create their profile by adding their Curriculum Vitae
 
