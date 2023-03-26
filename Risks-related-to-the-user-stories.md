@@ -34,7 +34,7 @@
 
 **Probability:** Moderate, as issues with login or resume updates can occur due to various reasons such as technical glitches, user errors, and system maintenance.
 
-**Impact: **High, as the inability to log in or update resumes can lead to frustration and potentially cause a user to miss out on job opportunities, which can harm the website's reputation and user experience.
+**Impact:** High, as the inability to log in or update resumes can lead to frustration and potentially cause a user to miss out on job opportunities, which can harm the website's reputation and user experience.
 
 ------------------------------------------------------------------------------------------------------------------------------------------
 **User Story 4:** As an employer, I want to be able to browse candidates, so that I can select them for an interview
@@ -105,7 +105,7 @@
 
 **User story 9:** As an employer, I want to be able to view the job postings I added to the website, so that I can track them.
 
-**Possible Risk: **Inaccurate job posting information or incomplete posting details may lead to confusion, wasted time, and missed opportunities for potential candidates.
+**Possible Risk:** Inaccurate job posting information or incomplete posting details may lead to confusion, wasted time, and missed opportunities for potential candidates.
 
 **Countermeasure 1:** Employers should ensure that all job postings include complete and accurate information, such as job title, location, duties, qualifications, and application instructions.
 
