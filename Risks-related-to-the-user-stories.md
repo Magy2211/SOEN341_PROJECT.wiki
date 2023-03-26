@@ -17,7 +17,7 @@
 
 **Countermeasure 1:** Ensuring that location data is accurate and up-to-date by regularly reviewing and updating the website's location database.
 
-**Countermeasure 2: **Implementing a search algorithm that takes into account a user's specified location criteria and provides relevant and accurate job search results.
+**Countermeasure 2:** Implementing a search algorithm that takes into account a user's specified location criteria and provides relevant and accurate job search results.
 
 **Probability:** Moderate, as the accuracy of location data can be impacted by various factors such as user input errors, incomplete or outdated information, and system issues.
 
@@ -30,7 +30,7 @@
 
 **Countermeasure 1:** Developers must ensure that it is simple to submit an application for a job, upload a resume, and ensure that the website is set up and prepared for file uploads.
 
-**Countermeasure 2: **Providing clear and straightforward directions on how to register and upload resumes, including information on how to troubleshoot common issues can help users overcome login or resume update issues and ensure a positive user experience.
+**Countermeasure 2:** Providing clear and straightforward directions on how to register and upload resumes, including information on how to troubleshoot common issues can help users overcome login or resume update issues and ensure a positive user experience.
 
 **Probability:** Moderate, as issues with login or resume updates can occur due to various reasons such as technical glitches, user errors, and system maintenance.
 
@@ -67,7 +67,7 @@
 
 **Possible Risk:** The job postings on the website are not up to date, resulting in candidates applying to jobs that are no longer available or wasting time browsing irrelevant job listings.
 
-**Countermeasure 1: **Regularly updating the job postings on the website to ensure that they accurately reflect current job openings.
+**Countermeasure 1:** Regularly updating the job postings on the website to ensure that they accurately reflect current job openings.
 
 **Countermeasure 2:** Implementing a filtering system that allows candidates to search for job postings based on factors such as date posted, job type, and location. 
 
@@ -95,7 +95,7 @@
 
 **Countermeasure 1:** Conducting regular testing of the application submission process to identify and address any technical issues that may arise. This can include testing for issues such as broken links, incorrect forms, and errors in the application submission process. 
 
-**Countermeasure 2:** Providing clear and concise instructions for candidates on how to submit their applications, including information on required application materials and any technical requirements. This can help reduce confusion and frustration for candidates and improve their overall experience on the website.
+**Countermeasure 2:** Providing clear and concise instructions for candidates on how to submit their applications, including information on required application materials and any technical requirements.
 
 **Probability:** Medium. As technical issues can arise from a variety of factors such as server maintenance, updates, or glitches in the system.
 
@@ -109,9 +109,9 @@
 
 **Countermeasure 1:** Employers should ensure that all job postings include complete and accurate information, such as job title, location, duties, qualifications, and application instructions.
 
-**Countermeasure 2: **Providing a dashboard or interface for employers to easily manage and track their job postings can help streamline the process and ensure that all postings are up-to-date and accurate. 
+**Countermeasure 2:** Providing a dashboard or interface for employers to easily manage and track their job postings can help streamline the process and ensure that all postings are up-to-date and accurate. 
 
-**Probability: **Medium to High, as inaccurate or incomplete job postings can occur due to human error or lack of attention to detail.
+**Probability:** Medium to High, as inaccurate or incomplete job postings can occur due to human error or lack of attention to detail.
 
 **Impact:** Moderate to High, as inaccurate or incomplete job postings can lead to confusion and missed opportunities for potential candidates.
 
@@ -126,7 +126,7 @@
 
 **Probability:** Moderate, as there is a possibility that candidates may not provide complete or accurate information.
 
-**Impact: **High, as incomplete or inaccurate information could result in wasted time and missed opportunities for the employer.
+**Impact:** High, as incomplete or inaccurate information could result in wasted time and missed opportunities for the employer.
 
 ------------------------------------------------------------------------------------------------------------------------------------------
 **User story 12:** As a student/candidate, I want to be able to sort the job postings by expiration date, so that I can prioritize my applications.
@@ -139,7 +139,7 @@
 
 **Probability:** Medium, as inaccuracies in job posting data can happen, but can be mitigated with regular updates and maintenance.
 
-**Impact: **Moderate, as candidates may waste time applying to expired job postings or miss out on job opportunities if they are not able to sort by expiration date.
+**Impact:** Moderate, as candidates may waste time applying to expired job postings or miss out on job opportunities if they are not able to sort by expiration date.
 
 ------------------------------------------------------------------------------------------------------------------------------------------
 **User story 13:** As a student/candidate, I want to be notified when I get an interview invitation, so that I can view my interview invitation.
@@ -150,7 +150,7 @@
 
 **Countermeasure 2:** Providing alternative notification methods, such as email or text message, in case the primary notification system fails. 
 
-Probability: Medium to high, as notification systems can be prone to failure or malfunction, and technical issues can arise unexpectedly.
+**Probability:** Medium to high, as notification systems can be prone to failure or malfunction, and technical issues can arise unexpectedly.
 
 **Impact:** High, as missed interview invitations can result in missed opportunities for candidates, and potentially impact their job search process and career prospects.
 
