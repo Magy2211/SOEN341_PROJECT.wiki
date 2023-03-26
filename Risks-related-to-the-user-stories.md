@@ -1,10 +1,10 @@
 **User story 1:** As a student/candidate, I want to be able to search for jobs on the website that match my requirements easily.
 
+**Possible Risk:** Inaccurate search results that do not match the candidate's requirements, leading to frustration and potentially missed opportunities.
+
 **Countermeasure 1:** Implementing a robust search algorithm that takes into account a candidate's specified criteria (such as location, job type, and experience level) to provide accurate and relevant search results.
 
 **Countermeasure 2:** Providing clear and concise instructions on how to use the search function, including information on how to refine and customize search criteria, to help users get the most out of the search functionality and avoid confusion or frustration.
-
-**Possible Risk:** Inaccurate search results that do not match the candidate's requirements, leading to frustration and potentially missed opportunities.
 
 **Probability:** Moderate, as the accuracy of the search results depends on the quality of the search algorithm and the data it uses, which can be impacted by various factors such as user input errors, incomplete or outdated information, and system issues.
 
@@ -144,15 +144,15 @@
 ------------------------------------------------------------------------------------------------------------------------------------------
 **User story 13:** As a student/candidate, I want to be notified when I get an interview invitation, so that I can view my interview invitation.
 
-Possible Risk: Notification system failure or malfunction, resulting in candidates not being notified of interview invitations in a timely manner, potentially leading to missed opportunities.
+**Possible Risk:** Notification system failure or malfunction, resulting in candidates not being notified of interview invitations in a timely manner, potentially leading to missed opportunities.
 
-Countermeasure 1: Implementing a reliable notification system that ensures candidates are alerted in a timely manner when they receive an interview invitation.
+**Countermeasure 1:** Implementing a reliable notification system that ensures candidates are alerted in a timely manner when they receive an interview invitation.
 
-Countermeasure 2: Providing alternative notification methods, such as email or text message, in case the primary notification system fails. 
+**Countermeasure 2:** Providing alternative notification methods, such as email or text message, in case the primary notification system fails. 
 
 Probability: Medium to high, as notification systems can be prone to failure or malfunction, and technical issues can arise unexpectedly.
 
-Impact: High, as missed interview invitations can result in missed opportunities for candidates, and potentially impact their job search process and career prospects.
+**Impact:** High, as missed interview invitations can result in missed opportunities for candidates, and potentially impact their job search process and career prospects.
 
 ------------------------------------------------------------------------------------------------------------------------------------------
 **User story 14:** As an employer, I want to be able to select a student for an interview, so that I can offer them a job.
