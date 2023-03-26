@@ -213,12 +213,11 @@ If all of the above steps are successfully completed, then your website satisfie
 4.	Verify that you can see a list of all the student candidates who have applied for the job.
 5.	Review each student candidate's application details to determine their fit for the job.
 6.	Select one or more student candidates whom you would like to interview.
-7.	Click on the "Interview Candidates" button for the selected student candidates.
-8.	Verify that you can select a date and time for the interview and send an interview invitation to the selected student candidate(s).
-9.	Verify that the selected student candidate(s) receive a notification of the interview invitation.
-10.	If the selected student candidate(s) accept the interview invitation, proceed to schedule and conduct the interview.
-11.	After the interview, evaluate the student candidate(s) and decide whether to offer them a job.
-12.	If you decide to offer a job, notify the student candidate(s) and proceed with the hiring process.
+7.	Verify that you can select a date and time for the interview and send an interview invitation to the selected student candidate(s).
+8.	Verify that the selected student candidate(s) receive a notification of the interview invitation.
+9.	If the selected student candidate(s) accept the interview invitation, proceed to schedule and conduct the interview.
+10.	After the interview, evaluate the student candidate(s) and decide whether to offer them a job.
+11.	If you decide to offer a job, notify the student candidate(s) and proceed with the hiring process.
 
 
 
