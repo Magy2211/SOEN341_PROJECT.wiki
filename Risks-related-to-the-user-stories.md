@@ -6,12 +6,12 @@
 
 **Countermeasure 2:** Providing clear and concise instructions on how to use the search function, including information on how to refine and customize search criteria, to help users get the most out of the search functionality and avoid confusion or frustration.
 
-**Probability:** Moderate, as the accuracy of the search results depends on the quality of the search algorithm and the data it uses, which can be impacted by various factors such as user input errors, incomplete or outdated information, and system issues.
+**Probability:** Moderate, as the accuracy of the search results, depends on the quality of the search algorithm and the data it uses, which can be impacted by various factors such as user input errors, incomplete or outdated information, and system issues.
 
 **Impact:** Moderate, as inaccurate search results can lead to frustration and potentially cause a user to miss out on job opportunities that meet their requirements, which can negatively impact their job search experience and potentially harm the website's reputation.
 
 ------------------------------------------------------------------------------------------------------------------------------------------
-**User story 2:** As a user, I want to be able to search for jobs by location on the website, so that I can find opportunities in my desired area.
+**User story 2:** As a user, I want to be able to search for jobs by location on the website so that I can find opportunities in my desired area.
 
 **Possible Risk:** Incorrect or incomplete location data, leading to inaccurate job search results and user frustration.
 
@@ -19,7 +19,7 @@
 
 **Countermeasure 2:** Implementing a search algorithm that takes into account a user's specified location criteria and provides relevant and accurate job search results.
 
-**Probability:** Moderate, as the accuracy of location data can be impacted by various factors such as user input errors, incomplete or outdated information, and system issues.
+**Probability:** Moderate, as the accuracy of location data, can be impacted by various factors such as user input errors, incomplete or outdated information, and system issues.
 
 **Impact:** Moderate, as inaccurate job search results can lead to frustration and potentially cause a user to miss out on job opportunities in their desired location, which can negatively impact their job search experience and potentially harm the website's reputation.
 
@@ -37,7 +37,7 @@
 **Impact:** High, as the inability to log in or update resumes can lead to frustration and potentially cause a user to miss out on job opportunities, which can harm the website's reputation and user experience.
 
 ------------------------------------------------------------------------------------------------------------------------------------------
-**User Story 4:** As an employer, I want to be able to browse candidates, so that I can select them for an interview
+**User Story 4:** As an employer, I want to be able to browse candidates so that I can select them for an interview
 
 **Possible Risk:** If the candidate doesn't provide all of their information or a LinkedIn profile, the employer may have trouble locating them, which could result in dissatisfaction and possibly lost opportunities.
 
@@ -93,7 +93,7 @@
 
 **Possible Risk:** Technical issues that prevent candidates from submitting their applications, leading to lost opportunities and frustration for candidates. 
 
-**Countermeasure 1:** Conducting regular testing of the application submission process to identify and address any technical issues that may arise. This can include testing for issues such as broken links, incorrect forms, and errors in the application submission process. 
+**Countermeasure 1:** Conducting regular testing of the application submission process to identify and address any technical issues that may arise. 
 
 **Countermeasure 2:** Providing clear and concise instructions for candidates on how to submit their applications, including information on required application materials and any technical requirements.
 
@@ -103,7 +103,7 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------------
 
-**User story 9:** As an employer, I want to be able to view the job postings I added to the website, so that I can track them.
+**User story 9:** As an employer, I want to be able to view the job postings I added to the website so that I can track them.
 
 **Possible Risk:** Inaccurate job posting information or incomplete posting details may lead to confusion, wasted time, and missed opportunities for potential candidates.
 
@@ -111,16 +111,16 @@
 
 **Countermeasure 2:** Providing a dashboard or interface for employers to easily manage and track their job postings can help streamline the process and ensure that all postings are up-to-date and accurate. 
 
-**Probability:** Medium to High, as inaccurate or incomplete job postings can occur due to human error or lack of attention to detail.
+**Probability:** Medium to High, as inaccurate or incomplete job postings, can occur due to human error or lack of attention to detail.
 
 **Impact:** Moderate to High, as inaccurate or incomplete job postings can lead to confusion and missed opportunities for potential candidates.
 
 ------------------------------------------------------------------------------------------------------------------------------------------
-**User story 10:** As an employer, I want to be able to view the complete information of a student who applied to my job posting, so that I can determine if they meet the job requirements.
+**User story 10:** As an employer, I want to be able to view the complete information of a student who applied to my job posting so that I can determine if they meet the job requirements.
 
 **Possible Risk:** If the information provided by the student is incomplete or inaccurate, the employer may waste time reviewing an unsuitable candidate and miss out on other potential candidates.
 
-**Countermeasure 1:** Implement a validation process that requires candidates to fill out all necessary information and provide accurate data before they can submit their application. This can include mandatory fields, such as contact information, education, work experience, and skills.
+**Countermeasure 1:** Implement a validation process that requires candidates to fill out all necessary information and provide accurate data before they can submit their applications. This can include mandatory fields, such as contact information, education, work experience, and skills.
 
 **Countermeasure 2:** Provide an option for employers to request additional information or documentation from candidates who meet certain qualifications or criteria. 
 
@@ -155,9 +155,9 @@
 **Impact:** High, as missed interview invitations can result in missed opportunities for candidates, and potentially impact their job search process and career prospects.
 
 ------------------------------------------------------------------------------------------------------------------------------------------
-**User story 14:** As an employer, I want to be able to select a student for an interview, so that I can offer them a job.
+**User story 14:** As an employer, I want to be able to select a student for an interview so that I can offer them a job.
 
-**Possible Risk:** Technical issues with the website that prevent employers from selecting candidates for interviews, resulting in lost opportunities and frustration for both the employer and candidates.
+**Possible Risk:** Technical issues with the website prevent employers from selecting candidates for interviews, resulting in lost opportunities and frustration for both the employer and candidates.
 
 **Countermeasure 1:** Ensuring the website's selection process is simple and straightforward, with clear instructions on how to select candidates for interviews.
 
