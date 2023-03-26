@@ -1,14 +1,14 @@
 **User story 1:** As a student/candidate, I want to be able to search for jobs on the website that match my requirements easily.
 
-Countermeasure 1: Implementing a robust search algorithm that takes into account a candidate's specified criteria (such as location, job type, and experience level) to provide accurate and relevant search results.
+**Countermeasure 1:** Implementing a robust search algorithm that takes into account a candidate's specified criteria (such as location, job type, and experience level) to provide accurate and relevant search results.
 
-Countermeasure 2: Providing clear and concise instructions on how to use the search function, including information on how to refine and customize search criteria, to help users get the most out of the search functionality and avoid confusion or frustration.
+**Countermeasure 2:** Providing clear and concise instructions on how to use the search function, including information on how to refine and customize search criteria, to help users get the most out of the search functionality and avoid confusion or frustration.
 
-Possible Risk: Inaccurate search results that do not match the candidate's requirements, leading to frustration and potentially missed opportunities.
+**Possible Risk:** Inaccurate search results that do not match the candidate's requirements, leading to frustration and potentially missed opportunities.
 
-Probability: Moderate, as the accuracy of the search results depends on the quality of the search algorithm and the data it uses, which can be impacted by various factors such as user input errors, incomplete or outdated information, and system issues.
+**Probability:** Moderate, as the accuracy of the search results depends on the quality of the search algorithm and the data it uses, which can be impacted by various factors such as user input errors, incomplete or outdated information, and system issues.
 
-Impact: Moderate, as inaccurate search results can lead to frustration and potentially cause a user to miss out on job opportunities that meet their requirements, which can negatively impact their job search experience and potentially harm the website's reputation.
+**Impact:** Moderate, as inaccurate search results can lead to frustration and potentially cause a user to miss out on job opportunities that meet their requirements, which can negatively impact their job search experience and potentially harm the website's reputation.
 
 
 
