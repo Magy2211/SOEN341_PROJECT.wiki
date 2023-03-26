@@ -10,8 +10,7 @@
 
 **Impact:** Moderate, as inaccurate search results can lead to frustration and potentially cause a user to miss out on job opportunities that meet their requirements, which can negatively impact their job search experience and potentially harm the website's reputation.
 
-
-
+------------------------------------------------------------------------------------------------------------------------------------------
 User story 2: As a user, I want to be able to search for jobs by location on the website, so that I can find opportunities in my desired area.
 
 Possible Risk: Incorrect or incomplete location data, leading to inaccurate job search results and user frustration.
