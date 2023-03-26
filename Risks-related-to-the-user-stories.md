@@ -52,7 +52,7 @@
 ------------------------------------------------------------------------------------------------------------------------------------------
 **User story 5:** As an employer, I want to be able to view the candidates who applied to each of my job postings, so that I can select them for an interview.
 
-**Possible Risk: **The website's database might not be able to handle a large amount of data, causing it to crash and preventing employers from viewing the candidates who have applied to their job postings.
+**Possible Risk:** The website's database might not be able to handle a large amount of data, causing it to crash and preventing employers from viewing the candidates who have applied to their job postings.
 
 **Countermeasure 1:** Optimizing the website's database to handle a large amount of data and ensuring that it is regularly backed up to prevent data loss. 
 
@@ -89,7 +89,7 @@
 **Impact:** High, as a malfunction or technical error can result in lost job opportunities and delay in filling vacant positions, which can impact the employer and the candidates negatively.
 
 ------------------------------------------------------------------------------------------------------------------------------------------
-**User story 8: **As a student/candidate, I want to be able to apply to job postings so that I can get selected for an interview.
+**User story 8:** As a student/candidate, I want to be able to apply to job postings so that I can get selected for an interview.
 
 **Possible Risk:** Technical issues that prevent candidates from submitting their applications, leading to lost opportunities and frustration for candidates. 
 
