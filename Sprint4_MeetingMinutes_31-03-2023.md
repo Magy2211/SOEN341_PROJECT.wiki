@@ -7,7 +7,7 @@ Additional features:
 
 *Continuous integration: (good amount the UAT written in code) (Magy) 
 *UAT as issues (Ibrahim) 
-*Enhancement for core feature 3: if a posting is removed or modified by the employer, the posting must be also removed from any candidates that have already applied for it. (Kiro)
+*Enhancement for core feature 3: if a posting is removed or modified by the employer, the posting must be also removed from any candidates that have already applied for it. (Kiro + Rana + Monika) (Page to view job description for the employer and add three buttons to edit/delete job posting and view the list of applicants)
 *Enhancement to core feature 4: Need the admin account to view user accounts (ask TA about who decides on permissions given to admin user) (Kiro + Laurie) 
 *Search and repair software bugs on your codebase using an automatic tool, eg. FindBugs, SonarQube, etc.  The tool must be approved by the TA during tutorials. 
 *Commenting the code (Everyone) 
