@@ -1,7 +1,7 @@
 Additional features: 
  * Search bar (Kiro) 
  * Feedback form in about page, results appear to admin user (Rana + Laurie) 
-  * Feedback should include textbox for customer to write feedback + rating system 
+  ** Feedback should include textbox for customer to write feedback + rating system 
  * Check with TA if viewing a list of jobs applied to is considered an additional feature (Magy)
  * add filtering of job postings by engineering major/date of expiration/company (Monika + Laurie + Kiro) 
 
