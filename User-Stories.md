@@ -11,7 +11,7 @@ As a student/candidate, I want to be able to browse available job postings so th
 ### User Story 8 (CORE FEATURE):  
 As a student/candidate, I want to be able to apply to jobs postings so that I can get selected for an interview. <br />
 
-### User Story 3:   
+### User Story 3: (EXTRA FEATURE)  
 As a student/candidate, I want to be able to view all the job postings I have applied to, so that I can track my applications. <br />
 
 ### User Story 4:   
@@ -34,11 +34,8 @@ As an employer, I want to be able to select a student for an interview, so that 
 
 # Sprint 4
 
-### User Story 2:
-As a student/candidate, I want to be able to filter the jobs postings by engineering field, so that I can see job postings that interest me. <br />
+### User Story 2: (EXTRA FEATURE)
+As a student/candidate, I want to be able to search through the job postings, so that I can find job postings that interest me. <br />
 
-### User Story 12:
-As a student/candidate, I want to be able to sort the jobs postings by expiration date, so that I can prioritize my applications. <br />
-
-### User Story 13:
-As a student/candidate, I want to be notified when I get an interview invitation, so that I can view my interview invitation. <br />
+### User Story 12: (EXTRA FEATURE)
+As a student/candidate/employer, I want to be able to provide feedback to the development team to suggest new features. <br />
