@@ -37,7 +37,7 @@ As a student/candidate, I want to be able to apply to jobs postings so that I ca
 ### Reasoning for attributed story points: 
 The story points attribution was based on the amount of work to be done for frontend and backend coding and how much testing and setup is required. 
 
-## User story #3:
+## User story #3: (EXTRA FEATURE)
 As a student/candidate, I want to be able to view all the job postings I have applied to, so that I can track my applications. <br />
 
 ### Tasks breakdown: 
@@ -109,5 +109,31 @@ As an employer, I want to be able to select a student for an interview, so that 
     * Task 14.2: Update the status of the student's application in the database. (3 story points)
 
 ### Total story points: 4
+### Reasoning for attributed story points: 
+The story points attribution was based on the amount of work to be done for frontend and backend coding and how much testing and setup is required.  
+
+# Sprint 4
+
+## User Story #2: (EXTRA FEATURE)
+As a student/candidate, I want to be able to search through the job postings, so that I can find job postings that interest me. <br />
+
+### Tasks breakdown: 
+    * Task 2.1: Include a search bar to the interface when a student is browsing for job postings. (1 story point)
+    * Task 2.2: Implement feature to search a match between the student input and the database. (3 story points)
+
+### Total story points: 4
+### Reasoning for attributed story points: 
+The story points attribution was based on the amount of work to be done for frontend and backend coding and how much testing and setup is required.  
+
+
+## User Story #12: (EXTRA FEATURE)
+As a student/candidate/employer, I want to be able to provide feedback to the development team to suggest new features. <br />
+
+### Tasks breakdown: 
+    * Task 12.1: Create a user interface for the students and employers to send feedback. (1 story point)
+    * Task 12.2: Create a database to store the user feedback forms. (1 story point)
+    * Task 12.3 Implement a feature for the admin to view the feedback forms. (5 story points)
+
+### Total story points: 7
 ### Reasoning for attributed story points: 
 The story points attribution was based on the amount of work to be done for frontend and backend coding and how much testing and setup is required.  
