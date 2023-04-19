@@ -1,3 +1,22 @@
+**Attendees:**
+* Rana Gohar
+* Monika Moanes
+* Kirollos Georgy
+* Laurie Anne Laberge
+* Magy Gerges
+
+
+**Absents:**
+* Ibrahim Abdelhadi
+
+**Location:** Online  
+**Date:** Tuesday, March 31, 2023   
+**Start time:** 7:00 pm   
+**End time:** 8:00 pm
+
+**Objectives:**
+* Distribute tasks left to be done for sprint 4
+
 Additional features: 
  * Search bar (Kiro) 
  * Feedback form in about page, results appear to admin user (Rana + Laurie) 
