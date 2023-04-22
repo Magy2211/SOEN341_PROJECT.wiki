@@ -29,7 +29,7 @@ As an employer, I want to be able to view the candidates who applied to each of 
 ### User Story 10:   
 As an employer, I want to be able to view the complete information of a student who applied to my job posting, so that I can determine if they meet the job requirements. <br />
 
-### User story #14:
+### User story 14:
 As an employer, I want to be able to select a student for an interview, so that I can offer them a job. <br />
 
 # Sprint 4
