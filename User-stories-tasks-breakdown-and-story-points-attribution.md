@@ -5,7 +5,7 @@ As a student/candidate, I want to be able to manage my profile to provide accura
 
 ### Tasks breakdown: 
     * Task 1.1: Implement a registration and login system. (3 story points)
-    * Task 1.2: Create a databse table containing students personal information. (1 story point)
+    * Task 1.2: Create a database table containing students personal information. (1 story point)
     * Task 1.3: Create user interface for entering personal information and viewing the information. (3 story points)
     * Task 1.4: Implement a feature to modify a student information in the database. (2 story points)
 
